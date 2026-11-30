@@ -19,3 +19,6 @@ Desktop.ini
 *.swp
 *.swo
 *~
+
+# IDE project files.
+.idea/
